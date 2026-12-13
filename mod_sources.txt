@@ -1,30 +1,112 @@
-# Paste Steam Workshop URLs or IDs below.
-# Format: URL/ID # Tag (Optional)
-# Example: 450814997 # Weekend Ops, Core
+version = 2
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=887302721 # Boat Mod | Paddle Mod
-https://steamcommunity.com/sharedfiles/filedetails/?id=1736188034 # Laws Of War | Guilt & Remembrance
-https://steamcommunity.com/sharedfiles/filedetails/?id=2128773802 # Camouflage | RE: Camosys
-https://steamcommunity.com/sharedfiles/filedetails/?id=2281685552 # Boat Mod | Forward Scan Sonar For Ships
-https://steamcommunity.com/sharedfiles/filedetails/?id=2888888564 # Equipment | Advanced Equipment
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3783039225"
+name = "Salute for British Army, RAF & Royal Marines"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3164316521 # 1 Troop Retention Lanyards
-https://steamcommunity.com/sharedfiles/filedetails/?id=3303750651 # 1 Troop Compliance System
-https://steamcommunity.com/sharedfiles/filedetails/?id=3462231740 # 1 Troop Chemlight System
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=1736188034"
+name = "Laws Of War | Guilt & Remembrance"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3613999293 # Dynamic Incognito System
-https://steamcommunity.com/sharedfiles/filedetails/?id=3741044939 # Dynamic Incognito System Patch
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2127693591"
+name = "Real Engine"
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=2482773252 # Military Tandem Tethered Bundle
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2128773802"
+name = "Camouflage | RE: Camosys"
 
-# Temp
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2281685552"
+name = "Boat Mod | Forward Scan Sonar For Ships"
 
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2888888564"
+name = "Equipment | Advanced Equipment"
 
-# For Arbo
-https://steamcommunity.com/sharedfiles/filedetails/?id=3571982186 # Utility | Gunmetal Grooves
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3164316521"
+name = "1 Troop Retention Lanyards"
 
-[ignore]
-# List mods to exclude from download/sync below
-https://steamcommunity.com/sharedfiles/filedetails/?id=450814997 # Core | CBA_A3
-https://steamcommunity.com/sharedfiles/filedetails/?id=463939057 # Overhaul | ace
-https://steamcommunity.com/sharedfiles/filedetails/?id=843425103 # Characters | RHSAFRF
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3303750651"
+name = "1 Troop Compliance System"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3462231740"
+name = "1 Troop Chemlight System"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3613999293"
+name = "Dynamic Incognito System"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3741044939"
+name = "Dynamic Incognito System Patch"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2482773252"
+name = "Military Tandem Tethered Bundle"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3571982186"
+name = "Utility | Gunmetal Grooves"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3721554771"
+name = "Moderate Weight Limit"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3815333918"
+name = "Hatchet 350-6 Systems - Test Suite"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2833301926"
+name = "SRV LynX - Ultimate Special Forces Vehicle"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3460981677"
+name = "GX - Drones"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=757768585"
+name = "Foxhound Siberian guard"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=757768585"
+name = "Vehicle marking + Dependences"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3665019454"
+name = "Buncha Ghilles"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2034767030"
+name = "3DMA"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=3604037915"
+name = "Ratworks - Bandoliers"
+
+[[mods]]
+id = "https://steamcommunity.com/workshop/filedetails/?id=3604026598"
+name = "Ratworks - Core"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=2273016995"
+name = "Marshall's ACE 3 Tandem Mod"
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=450814997"
+role = "ignore"
+enabled = false
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=463939057"
+role = "ignore"
+enabled = false
+
+[[mods]]
+id = "https://steamcommunity.com/sharedfiles/filedetails/?id=843425103"
+role = "ignore"
+enabled = false
