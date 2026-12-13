@@ -1,4 +1,4 @@
-// UKSFTA HEMTT Hook: CfgPatches Sync
+// TAG UK HEMTT Hook: CfgPatches Sync
 // Scans CfgVehicles and CfgWeapons to populate units[] and weapons[]
 
 print("HOOK: Synchronizing CfgPatches metadata...");

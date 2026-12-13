@@ -1,15 +1,15 @@
-# UKSFTA Mods
+# TAG UK | 12th Armoured Battlegroup - Mods
 
-Core gameplay modifications and asset collection for UKSF Taskforce Alpha.
+Core gameplay modifications and asset collection for TAG UK | 12th Armoured Battlegroup.
 
 This repository is the central hub for the unit's custom internal modifications,
 including uniform patches, flags, and quality-of-life adjustments.
 
 ## Features
 
-- Standardised VFS: Unified loading under the `z\\uksfta` namespace.
+- Standardised VFS: Unified loading under the `z\\tag` namespace.
 - Optimised Assets: Binarised textures and models for simulation performance.
-- Unit Identity: Collection of Taskforce Alpha flags and insignia.
+- Unit Identity: Collection of TAG UK | 12th Armoured Battlegroup flags and insignia.
 
 ## Requirements
 
@@ -18,8 +18,8 @@ including uniform patches, flags, and quality-of-life adjustments.
 
 ## Technical
 
-- VFS Prefix: `z\\uksfta\\core`
-- Build System: Automated via [UKSFTA-Tools](https://github.com/UKSFTA/UKSFTA-Tools).
+- VFS Prefix: `z\\tag\\core`
+- Build System: Automated via [12ABG-Tools](https://github.com/TAG-UK/12ABG-Tools).
 
 ## Licence
 
