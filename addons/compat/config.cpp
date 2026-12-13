@@ -3,19 +3,19 @@
 #define QUOTE(var) #var
 
 class CfgPatches {
-    class UKSFTA_Mods_Compat {
-        name = "UKSF Taskforce Alpha Mods - Compatibility & Fixes";
+    class TAG_Mods_Compat {
+        name = "TAG UK | 12th Armoured Battlegroup - Mods Compatibility & Fixes";
         units[] = {}; // Hook will sync these
         weapons[] = {};
         requiredVersion = 1.64;
         requiredAddons[] = {
-            "UKSFTA_Mods_Main", // Load main first to establish categories
+            "TAG_Mods_Main", // Load main first to establish categories
             "A3_Weapons_F",
             "rhsusf_c_weapons",
             "Louetta_seven"
         };
-        author = "UKSF Taskforce Alpha Team";
-        authors[] = {"UKSF Taskforce Alpha Team"};
+        author = "TAG UK | 12th Armoured Battlegroup";
+        authors[] = {"TAG UK | 12th Armoured Battlegroup"};
         version = QUOTE(MAJOR.MINOR.PATCHLVL);
         versionStr = QUOTE(MAJOR.MINOR.PATCHLVL);
         versionAr[] = {MAJOR,MINOR,PATCHLVL};

@@ -1,6 +1,6 @@
-name = "UKSF Task Force Alpha - Mods"
-author = "UKSF Taskforce Alpha Team"
-prefix = "uksfta"
+name = "TAG UK | 12th Armoured Battlegroup - Mods"
+author = "TAG UK | 12th Armoured Battlegroup"
+prefix = "tag"
 mainprefix = "z"
 
 
@@ -25,7 +25,7 @@ workshop_id = "3462905403"
 workshop_tags = ["Mod", "Addon"]
 
 [hemtt.signing]
-authority = "UKSFTA"
+authority = "TAG"
 
 [hemtt.include]
 "include" = ""

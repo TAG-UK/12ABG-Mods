@@ -3,14 +3,14 @@
 #define QUOTE(var) #var
 
 class CfgPatches {
-    class UKSFTA_Mods_Main {
-        name = "UKSF Taskforce Alpha Mods - Main";
+    class TAG_Mods_Main {
+        name = "TAG UK | 12th Armoured Battlegroup - Mods Main";
         units[] = {};
         weapons[] = {};
         requiredVersion = 1.62;
         requiredAddons[] = {"A3_Data_F"};
-        author = "UKSF Taskforce Alpha Team";
-        authors[] = {"UKSF Taskforce Alpha Team"};
+        author = "TAG UK | 12th Armoured Battlegroup";
+        authors[] = {"TAG UK | 12th Armoured Battlegroup"};
         version = QUOTE(MAJOR.MINOR.PATCHLVL);
         versionStr = QUOTE(MAJOR.MINOR.PATCHLVL);
         versionAr[] = {MAJOR,MINOR,PATCHLVL};
@@ -19,35 +19,35 @@ class CfgPatches {
 
 // Global Editor Category (The "NATO/CSAT" level tab)
 class CfgEditorCategories {
-    class UKSFTA_Editor_Cat {
-        displayName = "UKSF Taskforce Alpha";
+    class TAG_Editor_Cat {
+        displayName = "TAG UK | 12th Armoured Battlegroup";
     };
 };
 
 // Global Subcategory (The "Infantry/Cars" folder inside the tab)
 class CfgEditorSubcategories {
-    class UKSFTA_SubCat_Vehicles {
+    class TAG_SubCat_Vehicles {
         displayName = "Vehicles (Reinforced)";
     };
 };
 
 // Global Faction (Links to Side and Category)
 class CfgFactionClasses {
-    class UKSFTA_Faction {
-        displayName = "UKSF Taskforce Alpha";
+    class TAG_Faction {
+        displayName = "TAG UK | 12th Armoured Battlegroup";
         side = 1; // BLUFOR
         priority = 1;
     };
 };
 
 class CfgMods {
-    author = "UKSF Taskforce Alpha Team";
-    logo = "z\uksfta\addons\main\data\icon_128_ca.paa";
-    logoOver = "z\uksfta\addons\main\data\icon_128_highlight_ca.paa";
-    logoSmall = "z\uksfta\addons\main\data\icon_64_ca.paa";
-    name = "UKSF Taskforce Alpha Mods";
-    overview = "UKSF Taskforce Alpha";
-    picture = "z\uksfta\addons\main\data\title_co.paa";
-    tooltip = "UKSFTA";
-    tooltipOwned = "UKSF Taskforce Alpha";
+    author = "TAG UK | 12th Armoured Battlegroup";
+    logo = "z\tag\addons\main\data\icon_128_ca.paa";
+    logoOver = "z\tag\addons\main\data\icon_128_highlight_ca.paa";
+    logoSmall = "z\tag\addons\main\data\icon_64_ca.paa";
+    name = "TAG UK | 12th Armoured Battlegroup - Mods";
+    overview = "TAG UK | 12th Armoured Battlegroup";
+    picture = "z\tag\addons\main\data\title_co.paa";
+    tooltip = "TAG UK";
+    tooltipOwned = "TAG UK | 12th Armoured Battlegroup";
 };
